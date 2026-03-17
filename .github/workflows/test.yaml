@@ -21,7 +21,7 @@ jobs:
         with:
           submodules: true
       - uses: ./.github/actions/install-deps
-      - uses: actions-rust-lang/setup-rust-toolchain@v1.15.2
+      - uses: actions-rust-lang/setup-rust-toolchain@v1.15.4
       - uses: mozilla-actions/sccache-action@v0.0.9
       - uses: taiki-e/install-action@v2.65.2
         with:
@@ -39,7 +39,7 @@ jobs:
         with:
           submodules: true
       - uses: ./.github/actions/install-deps
-      - uses: actions-rust-lang/setup-rust-toolchain@v1.15.2
+      - uses: actions-rust-lang/setup-rust-toolchain@v1.15.4
       - uses: mozilla-actions/sccache-action@v0.0.9
       - uses: taiki-e/install-action@v2.65.2
         with:
@@ -54,7 +54,7 @@ jobs:
         with:
           submodules: true
       - uses: ./.github/actions/install-deps
-      - uses: actions-rust-lang/setup-rust-toolchain@v1.15.2
+      - uses: actions-rust-lang/setup-rust-toolchain@v1.15.4
       - uses: mozilla-actions/sccache-action@v0.0.9
       - uses: taiki-e/install-action@v2.65.2
         with:
@@ -79,7 +79,7 @@ jobs:
       - uses: ./.github/actions/install-deps
         with:
           for-image: "${{ matrix.os }}"
-      - uses: actions-rust-lang/setup-rust-toolchain@v1.15.2
+      - uses: actions-rust-lang/setup-rust-toolchain@v1.15.4
       - uses: mozilla-actions/sccache-action@v0.0.9
       - uses: taiki-e/install-action@v2.65.2
         with:
@@ -94,7 +94,7 @@ jobs:
         with:
           submodules: true
       - uses: ./.github/actions/install-deps
-      - uses: actions-rust-lang/setup-rust-toolchain@v1.15.2
+      - uses: actions-rust-lang/setup-rust-toolchain@v1.15.4
         with:
           toolchain: nightly
           components: llvm-tools
